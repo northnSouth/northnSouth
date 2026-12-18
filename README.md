@@ -4,11 +4,11 @@
 
 ## Hi, I'm [North](github.com/northnSouth)
 
-🎓 Computer Engineering undergraduate at [Diponegoro University](https://undip.ac.id/).
-
 💻 Mobile roboticist and low-level software engineer.
 
 🥼 Part of [Undip Robotics Development Center](https://www.instagram.com/robotikundip/)
+
+🎓 Computer Engineering undergraduate at [Diponegoro University](https://undip.ac.id/).
 
 🐧 Free and Open Source Software !
 
