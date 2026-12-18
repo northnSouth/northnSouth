@@ -18,7 +18,8 @@
 
 [![](https://skillicons.dev/icons?i=ros,cpp,c,py,docker,linux,debian,mint,raspberrypi,arduino)](https://skillicons.dev)
 
-- Robotics with [ROS 2](https://github.com/ros2) and [Gazebo](https://gazebosim.org/home) for simulation.
-- C++ and Python proficiency, uses Docker occasionally. 
+- Robotics with [ROS 2](https://github.com/ros2) toolchain and simulations with [Gazebo](https://gazebosim.org/home).
+- Proficiency in C, C++, Python, and growing.
+- Docker experience with ROS2 images.
 - Familiarity with Debian-based Linux distributions, Mint daily driver since 2021.
-- Hard and soft real-time embedded software on Raspberry Pi, STM32, Arduino, and NVIDIA Jetson.
+- Hard and soft real-time embedded software on Raspberry Pi SBCs, STM32 MCUs, Arduino devboards, and NVIDIA Jetson platform.
