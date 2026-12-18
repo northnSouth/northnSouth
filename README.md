@@ -22,4 +22,5 @@
 - Proficiency in C, C++, Python, and growing.
 - Docker experience with ROS2 images.
 - Familiarity with Debian-based Linux distributions, Mint daily driver since 2021.
-- Hard and soft real-time embedded software on Raspberry Pi SBCs, STM32 MCUs, Arduino devboards, and NVIDIA Jetson platform.
+- Embedded software design and development in general.
+- Real-time and low-footprint data acquisition and transmission between Linux SBCs (Raspberry Pi, NVIDIA Jetson) and microcontrollers (mainly STM32 family).
