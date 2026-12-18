@@ -6,7 +6,7 @@
 
 💻 Mobile robotics, low-level software, and embedded hardware specialist.
 
-🥼 Part of [Undip Robotics Development Center](https://www.instagram.com/robotikundip/)
+🥼 Part of [Undip Robotics Development Center](https://www.instagram.com/robotikundip/).
 
 🎓 Computer Engineering undergraduate at [Diponegoro University](https://undip.ac.id/).
 
