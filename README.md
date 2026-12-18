@@ -23,4 +23,4 @@
 - Docker experience with ROS2 images.
 - Familiarity with Debian-based Linux distributions, Mint daily driver since 2021.
 - Embedded software design and development in general.
-- Real-time and low-footprint data acquisition and transmission between Linux SBCs (Raspberry Pi, NVIDIA Jetson) and microcontrollers (mainly STM32 family).
+- Real-time, low-footprint data acquisition and transmission between Linux SBCs (Raspberry Pi, NVIDIA Jetson) and microcontrollers (mainly STM32 family).
